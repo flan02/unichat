@@ -32,3 +32,9 @@ You need an SSH key; use ssh-keygen -t ed25519 (defaults work)
 When you receive complex JSON data, you can use the JSON formatter to organize it and make it easier to read. After that you can use the JSON to TypeScript converter to convert the JSON data into TypeScript interfaces.
 
 ![Modern messaging app](https://github.com/flan02/unichat/blob/main/public/unichat-readme.png)
+
+### Features
+
+- Real-time messaging with WebSockets
+- User authentication with Clerk
+- Push notifications with VAPID keys
