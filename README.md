@@ -38,3 +38,9 @@ When you receive complex JSON data, you can use the JSON formatter to organize i
 - Real-time messaging with WebSockets
 - User authentication with Clerk
 - Push notifications with VAPID keys
+
+### Installation
+
+1. Clone the repository: `git clone
+2. Navigate to the project directory: `cd unichat`
+3. Install dependencies: `npm install`
